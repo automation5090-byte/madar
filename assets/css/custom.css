@@ -95,3 +95,17 @@ footer .border-t *{line-height:1.7}
 
 /* map embed fallback tint so it never reads as a dead white block */
 iframe[src*="maps.google"],iframe[src*="google.com/maps"]{background:#F2F3FA}
+
+/* contact rows: smaller diamond icon on the right, text in front of it */
+div.flex.justify-end.items-center.gap-5{flex-direction:row-reverse!important;justify-content:flex-start!important;gap:14px!important}
+div.flex.justify-end.items-center.gap-5 > div:last-child > svg{width:46px!important;height:46px!important}
+div.flex.justify-end.items-center.gap-5 > div:first-child{text-align:right}
+span[role="img"].text-6xl{font-size:1.9rem!important;line-height:1}
+
+/* CTA labels must stay inside their button at every width */
+div.flex.gap-3 > a{white-space:normal!important;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;min-height:44px;line-height:1.45;padding-block:.6rem}
+@media (max-width:860px){div.flex.gap-3{flex-wrap:wrap}div.flex.gap-3 > a{flex:1 1 100%!important}}
+
+/* mobile drawer must sit above the floating navbar */
+.mdrawer{z-index:1000001}
+.mdrawer__overlay{z-index:1000000}
