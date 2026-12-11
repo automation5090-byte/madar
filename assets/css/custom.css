@@ -1,0 +1,50 @@
+/* static build: nothing may stay hidden without JS */
+.reveal-pending,.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
+[class*="animate-"]{animation-duration:.001ms!important;animation-delay:0s!important;opacity:1!important}
+
+/* floating whatsapp */
+.wa-float{position:fixed;inset-inline-end:16px;bottom:16px;z-index:9998;display:inline-flex;align-items:center;gap:10px;
+  min-height:48px;padding:0 18px;border-radius:999px;background:#00C98E;color:#04140F;font-weight:800;
+  box-shadow:0 12px 30px -10px rgba(0,0,0,.55);text-decoration:none}
+.wa-float:hover{background:#00FFB2}
+.wa-float svg{width:22px;height:22px;flex:none}
+@media (max-width:640px){.wa-float{padding:0;width:56px;height:56px;justify-content:center}.wa-float span{display:none}}
+
+/* mobile drawer */
+.mdrawer{position:fixed;inset:0;z-index:9997;visibility:hidden;pointer-events:none}
+.mdrawer__overlay{position:fixed;inset:0;background:rgba(4,14,20,.55);opacity:0;transition:opacity .25s;z-index:9996;visibility:hidden}
+html.drawer-open .mdrawer{visibility:visible;pointer-events:auto}
+html.drawer-open .mdrawer__overlay{opacity:1;visibility:visible}
+.mdrawer__panel{position:absolute;inset-block:0;inset-inline-start:0;width:min(86vw,360px);background:#fff;
+  transform:translateX(-100%);transition:transform .28s ease;display:flex;flex-direction:column;padding:18px;overflow-y:auto}
+html.drawer-open .mdrawer__panel{transform:translateX(0)}
+.mdrawer__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.mdrawer__brand{font-weight:800;color:#0B2923;font-size:1.15rem}
+.mdrawer__close{width:44px;height:44px;border:1px solid #e5e7eb;border-radius:12px;font-size:26px;line-height:1;color:#0B2923;background:#fff}
+.mdrawer ul{display:flex;flex-direction:column;gap:4px;margin:0;padding:0;list-style:none}
+.mdrawer ul a{display:flex;align-items:center;min-height:48px;padding:10px 6px;border-bottom:1px solid #eef1f2;color:#0B2923;font-weight:600;text-decoration:none}
+.mdrawer__cta{margin-top:18px;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;
+  background:linear-gradient(180deg,#1E7D67,#0B2923);color:#00FFB2;font-weight:800;text-decoration:none}
+
+/* mobile polish: no horizontal scroll, readable taps */
+html,body{overflow-x:hidden;max-width:100%}
+img,svg,video,iframe{max-width:100%}
+a,button{min-height:0}
+@media (max-width:640px){
+  a,button{ -webkit-tap-highlight-color:transparent }
+  .wa-float{bottom:14px}
+}
+
+/* enlarged tap targets (added by custom.js on <=1024px) */
+.tap44{min-height:44px;display:inline-flex;align-items:center}
+input,select,textarea{min-height:44px}
+
+/* footer contact block */
+.mf-contact{display:flex;flex-direction:column;gap:8px;margin-top:14px;width:100%}
+.mf-contact a,.mf-contact__row{display:flex;align-items:center;gap:10px;min-height:44px;color:rgba(255,255,255,.82);text-decoration:none;font-size:.92rem}
+.mf-contact a:hover{color:#00FFB2}
+.mf-contact__k{color:#00FFB2;font-weight:700;min-width:104px;font-size:.82rem}
+
+/* faq answers */
+.mf-faq{cursor:pointer}
+.mf-faq-a{margin-top:10px;color:inherit;opacity:.85;line-height:1.9;font-size:.95rem}
