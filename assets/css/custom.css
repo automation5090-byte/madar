@@ -130,3 +130,5 @@ div.flex.gap-3 > a{white-space:normal!important;overflow-wrap:anywhere;display:f
  .mf-contactsec{padding-top:40px}
  .mf-contactgrid{margin-top:0 !important}
 }
+
+.mf-num{margin-inline-start:6px}
