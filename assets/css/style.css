@@ -283,3 +283,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .fact b{font-size:1.3rem}
   .hero__title{letter-spacing:-.4px}
 }
+
+/* contact lists sitting on a light card, not the dark footer */
+.footer__contact--light .k{color:var(--muted,#6f7a85)}
+.footer__contact--light a{color:var(--ink)}
