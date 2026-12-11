@@ -59,3 +59,39 @@ input,select,textarea{min-height:44px}
 .mf-logo__txt strong{font-size:1.15rem;color:#0B2923;font-weight:800}
 .mf-logo__txt em{font-style:normal;font-size:.66rem;letter-spacing:.22em;color:#0F5B48;font-weight:700}
 .mf-logo__txt small{font-size:.56rem;color:#7C8892;letter-spacing:.02em}
+
+/* ---- mobile: navbar + hero spacing fixes ---- */
+@media (max-width:1024px){
+  nav{padding-inline:10px!important}
+  nav > div{width:100%!important;margin-inline:auto!important;padding-inline:14px!important;border-radius:26px!important}
+  nav .logo-intro-wrap{flex:none;max-width:48%;min-width:0;overflow:hidden}
+  nav .logo-intro-wrap .mf-logo{gap:7px;max-width:100%;overflow:hidden}
+  .mf-logo__mark{width:32px;height:26px}
+  .mf-logo__txt strong{font-size:.98rem;line-height:1}
+  .mf-logo__txt em{font-size:.5rem;letter-spacing:.12em}
+  .mf-logo__txt small{display:none}
+  nav button{flex:none}
+}
+@media (max-width:640px){
+  .mf-logo__txt em{display:none}
+  .mf-logo__txt strong{font-size:1.05rem}
+}
+
+/* official logo image */
+.mf-logo{display:inline-flex;align-items:center;max-width:100%}
+.mf-logo-img{display:block;height:40px;width:auto;max-width:100%}
+.mf-logo__txt,.mf-logo__mark{display:none}
+@media (max-width:1024px){
+  nav .logo-intro-wrap{max-width:none!important;overflow:visible!important}
+  .mf-logo-img{height:30px}
+}
+
+/* footer: official logo + bottom bar */
+.mf-footer-logo{height:auto;width:190px;max-width:70%;margin-inline:auto;display:block}
+@media (max-width:640px){.mf-footer-logo{width:150px}}
+footer .border-t{padding-block:16px}
+footer .border-t > div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;text-align:center}
+footer .border-t *{line-height:1.7}
+
+/* map embed fallback tint so it never reads as a dead white block */
+iframe[src*="maps.google"],iframe[src*="google.com/maps"]{background:#F2F3FA}
