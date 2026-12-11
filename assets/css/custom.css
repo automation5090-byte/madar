@@ -48,3 +48,6 @@ input,select,textarea{min-height:44px}
 /* faq answers */
 .mf-faq{cursor:pointer}
 .mf-faq-a{margin-top:10px;color:inherit;opacity:.85;line-height:1.9;font-size:.95rem}
+
+/* hero: real product screenshot in the hero media slot */
+.mf-hero-shot{width:100%;height:auto;object-fit:cover;border-radius:20px;box-shadow:0 34px 70px -34px rgba(0,0,0,.65)}
