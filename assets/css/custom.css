@@ -109,3 +109,11 @@ div.flex.gap-3 > a{white-space:normal!important;overflow-wrap:anywhere;display:f
 /* mobile drawer must sit above the floating navbar */
 .mdrawer{z-index:1000001}
 .mdrawer__overlay{z-index:1000000}
+
+/* contact icons: 4 clickable diamonds in one row */
+.mf-social{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:nowrap;margin-top:14px}
+.mf-ic{display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;text-decoration:none;flex:0 0 auto}
+.mf-ic__d{width:34px;height:34px;background:#003328;border:1.5px solid #00FFCA;border-radius:8px;transform:rotate(45deg);display:flex;align-items:center;justify-content:center;transition:background .2s}
+.mf-ic__d svg{width:17px;height:17px;transform:rotate(-45deg);stroke:#00FFB3;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mf-ic:hover .mf-ic__d,.mf-ic:focus-visible .mf-ic__d{background:#0B2923;border-color:#00FFB2}
+@media (max-width:400px){.mf-social{gap:9px}.mf-ic{width:44px;height:44px}}
