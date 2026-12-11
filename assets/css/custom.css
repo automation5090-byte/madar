@@ -117,3 +117,16 @@ div.flex.gap-3 > a{white-space:normal!important;overflow-wrap:anywhere;display:f
 .mf-ic__d svg{width:17px;height:17px;transform:rotate(-45deg);stroke:#00FFB3;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .mf-ic:hover .mf-ic__d,.mf-ic:focus-visible .mf-ic__d{background:#0B2923;border-color:#00FFB2}
 @media (max-width:400px){.mf-social{gap:9px}.mf-ic{width:44px;height:44px}}
+
+/* contact section: larger diamond icons with room for a small heading */
+.mf-headspace{height:34px}
+.mf-social--lg{gap:18px;margin-top:0;padding:2px 0 4px}
+.mf-social--lg .mf-ic{width:56px;height:56px}
+.mf-social--lg .mf-ic__d{width:42px;height:42px;border-radius:10px}
+.mf-social--lg .mf-ic__d svg{width:21px;height:21px}
+@media (max-width:400px){.mf-social--lg{gap:14px}}
+
+@media (max-width:1023px){
+ .mf-contactsec{padding-top:24px}
+ .mf-contactgrid{margin-top:0 !important}
+}
