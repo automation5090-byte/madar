@@ -64,7 +64,7 @@
     var drawer=document.createElement('div');
     drawer.className='mdrawer'; drawer.id='mdrawer';
     var html='<div class="mdrawer__panel" role="dialog" aria-modal="true" aria-label="القائمة">';
-    html+='<div class="mdrawer__head"><span class="mdrawer__brand">مدار</span><button class="mdrawer__close" aria-label="إغلاق القائمة">&times;</button></div><ul>';
+    html+='<div class="mdrawer__head"><img class="mf-logo-img" src="assets/img/logo-madar.png" alt="مدار" style="height:30px;width:auto"/><button class="mdrawer__close" aria-label="إغلاق القائمة">&times;</button></div><ul>';
     links.forEach(function(a){
       var t=(a.textContent||'').trim(); if(!t) return;
       html+='<li><a href="'+a.getAttribute('href')+'">'+t+'</a></li>';
